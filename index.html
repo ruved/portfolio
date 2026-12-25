@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ruved Aalam — Distributed Java &amp; Applied AI Systems</title>
+    <meta
+      name="description"
+      content="Ruved Aalam — Senior Software Engineer IC3 at Oracle (ex-Barclays, MAQ). 5 years building 5M+ event/day Kafka systems, sub-second Oracle JVM APIs, and production agentic AI platforms."
+    />
+    <meta property="og:title" content="Ruved Aalam — Senior Backend &amp; Applied AI Engineer" />
+    <meta
+      property="og:description"
+      content="Distributed Java systems (5M+ daily Kafka events, ~30% p95 latency reduction) &amp; production agentic AI (LangGraph, hybrid RAG, LoRA tool-calling)."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://portfolioruved.netlify.app/" />
+    <meta property="og:image" content="https://portfolioruved.netlify.app/og-image-v2.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ruved Aalam — Senior Backend &amp; Applied AI Engineer" />
+    <meta
+      name="twitter:description"
+      content="5M+ daily Kafka events · ~30% lower REST p95 · ~40% faster batch SQL · AegisFlow (163/163 tests, 0/175 red-team bypasses)."
+    />
+    <meta name="twitter:image" content="https://portfolioruved.netlify.app/og-image-v2.png" />
+    <meta name="theme-color" content="#050608" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      if (localStorage.getItem('portfolio-theme') === 'light') {
+        document.documentElement.classList.remove('dark');
+      }
+    </script>
+  </head>
+  <body class="bg-[#FAF9F6] text-zinc-900 dark:bg-[#050608] dark:text-zinc-100">
+    <div id="root"></div>
+
+    <!-- Static form declaration for Netlify Forms build-time detection -->
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="company" />
+      <input type="text" name="roleType" />
+      <textarea name="message"></textarea>
+    </form>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
