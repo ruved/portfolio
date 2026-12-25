@@ -41,7 +41,7 @@ export function Hero({ onOpenResume }: HeroProps) {
         className="dot-matrix pointer-events-none absolute inset-0 opacity-60 [mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_75%)]"
       />
 
-      <div className="relative mx-auto max-w-6xl px-4 pb-12 pt-10 sm:px-6 sm:pb-14 sm:pt-12 lg:px-8 lg:pt-14">
+      <div className="relative mx-auto max-w-6xl px-4 pb-10 pt-9 sm:px-6 sm:pb-11 sm:pt-11 lg:px-8 lg:pt-12">
         <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
           <motion.div
             initial={{ opacity: 0, y: 14 }}

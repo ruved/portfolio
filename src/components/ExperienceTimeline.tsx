@@ -74,7 +74,7 @@ export function ExperienceTimeline() {
   };
 
   return (
-    <section id="experience" className="scroll-mt-16 py-12 sm:py-14">
+    <section id="experience" className="scroll-mt-16 py-8 sm:py-10">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
@@ -96,7 +96,7 @@ export function ExperienceTimeline() {
           </button>
         </div>
 
-        <div className="mt-6 grid auto-rows-fr grid-cols-1 gap-4 md:grid-cols-3">
+        <div className="mt-5 grid auto-rows-fr grid-cols-1 gap-3.5 md:grid-cols-3">
           {EXPERIENCE_FLASHCARDS.map((item) => (
             <FlashCard
               key={item.id}

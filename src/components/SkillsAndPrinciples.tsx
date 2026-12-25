@@ -68,7 +68,7 @@ export function SkillsAndPrinciples() {
   };
 
   return (
-    <section id="skills" className="scroll-mt-16 py-12 sm:py-14">
+    <section id="skills" className="scroll-mt-16 py-8 sm:py-10">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
@@ -107,7 +107,7 @@ export function SkillsAndPrinciples() {
 
         <div
           id="education"
-          className="scroll-mt-20 mt-6 grid auto-rows-fr grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4"
+          className="scroll-mt-20 mt-5 grid auto-rows-fr grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4"
         >
           {STACK_FLASHCARDS.map((card) => (
             <FlashCard
@@ -148,14 +148,14 @@ export function SkillsAndPrinciples() {
                       {card.backItems.map((item) => (
                         <span
                           key={item}
-                          className="rounded border border-emerald-500/25 bg-white/70 px-1.5 py-0.5 font-mono text-[10px] leading-tight text-zinc-800 dark:bg-black/40 dark:text-zinc-200"
+                          className="rounded border border-emerald-500/25 bg-white/70 px-1.5 py-0.5 font-mono text-[9.5px] leading-tight text-zinc-800 dark:bg-black/40 dark:text-zinc-200"
                         >
                           {item}
                         </span>
                       ))}
                     </div>
                   </div>
-                  <div className="mt-3 flex justify-end border-t border-emerald-500/20 pt-2 font-mono text-[10.5px] text-emerald-600 dark:text-emerald-400">
+                  <div className="mt-2.5 flex justify-end border-t border-emerald-500/20 pt-2 font-mono text-[10px] text-emerald-600 dark:text-emerald-400">
                     <span className="inline-flex items-center gap-1">
                       <span>Flip back</span>
                       <RotateCw className="h-3 w-3" />

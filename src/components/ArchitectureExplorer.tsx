@@ -66,7 +66,7 @@ export function ArchitectureExplorer({
   };
 
   return (
-    <section id="architecture" className="scroll-mt-16 py-12 sm:py-14">
+    <section id="architecture" className="scroll-mt-16 pb-8 pt-9 sm:pb-10 sm:pt-10">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
           <div>
@@ -120,16 +120,16 @@ export function ArchitectureExplorer({
         </div>
 
         {/* Unified Canvas Surface */}
-        <div className="mt-6 overflow-hidden rounded-2xl border border-zinc-200/90 bg-white/80 backdrop-blur-sm dark:border-white/[0.08] dark:bg-[#0B0D12]/90">
+        <div className="mt-4 overflow-hidden rounded-2xl border border-zinc-200/90 bg-white/80 backdrop-blur-sm dark:border-white/[0.08] dark:bg-[#0B0D12]/90">
           {activeTab === 'aegisflow' && (
             <motion.div
               key="aegisflow"
               initial={{ opacity: 0, y: 6 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.16 }}
-              className="p-5 sm:p-8"
+              className="p-4 sm:p-6"
             >
-              <div className="flex flex-col gap-4 border-b border-zinc-200/80 pb-5 lg:flex-row lg:items-center lg:justify-between dark:border-white/[0.07]">
+              <div className="flex flex-col gap-3 border-b border-zinc-200/80 pb-4 lg:flex-row lg:items-center lg:justify-between dark:border-white/[0.07]">
                 <div className="flex flex-wrap items-center gap-2.5 font-mono text-xs text-emerald-600 dark:text-emerald-400">
                   <Sparkles className="h-3.5 w-3.5" />
                   <span>AEGISFLOW v1.0 · 163/163 TESTS · 0/175 BYPASSES</span>
@@ -181,11 +181,11 @@ export function ArchitectureExplorer({
               </div>
 
               {/* Animated SVG Signal Pipeline */}
-              <div className="mt-5 overflow-x-auto pb-1">
+              <div className="mt-3.5 overflow-x-auto pb-1">
                 <svg
                   key={pulseCount}
                   viewBox="0 0 860 112"
-                  className="h-28 w-full min-w-[660px]"
+                  className="h-24 w-full min-w-[660px]"
                   aria-label="AegisFlow animated data pipeline"
                 >
                   {[
@@ -445,9 +445,9 @@ export function ArchitectureExplorer({
               initial={{ opacity: 0, y: 6 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.16 }}
-              className="p-5 sm:p-8"
+              className="p-4 sm:p-6"
             >
-              <div className="flex flex-col gap-4 border-b border-zinc-200/80 pb-5 lg:flex-row lg:items-center lg:justify-between dark:border-white/[0.07]">
+              <div className="flex flex-col gap-3 border-b border-zinc-200/80 pb-4 lg:flex-row lg:items-center lg:justify-between dark:border-white/[0.07]">
                 <div className="flex items-center gap-2 font-mono text-xs text-emerald-600 dark:text-emerald-400">
                   <Activity className="h-3.5 w-3.5" />
                   <span>BARCLAYS · 5M+ DAILY KAFKA EVENTS &amp; OUTBOX REPLAY</span>
@@ -471,10 +471,10 @@ export function ArchitectureExplorer({
                 </div>
               </div>
 
-              <div className="mt-5 overflow-x-auto pb-1">
+              <div className="mt-3.5 overflow-x-auto pb-1">
                 <svg
                   viewBox="0 0 860 175"
-                  className="h-44 w-full min-w-[660px]"
+                  className="h-36 w-full min-w-[660px]"
                   aria-label="Barclays Kafka Outbox and DLQ flow"
                 >
                   <line
@@ -630,9 +630,9 @@ export function ArchitectureExplorer({
               initial={{ opacity: 0, y: 6 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.16 }}
-              className="p-5 sm:p-8"
+              className="p-4 sm:p-6"
             >
-              <div className="flex flex-col gap-4 border-b border-zinc-200/80 pb-5 lg:flex-row lg:items-center lg:justify-between dark:border-white/[0.07]">
+              <div className="flex flex-col gap-3 border-b border-zinc-200/80 pb-4 lg:flex-row lg:items-center lg:justify-between dark:border-white/[0.07]">
                 <div className="flex items-center gap-2 font-mono text-xs text-emerald-600 dark:text-emerald-400">
                   <Zap className="h-3.5 w-3.5" />
                   <span>ORACLE IC3 · JVM/SQL PROFILER &amp; RBAC TOOL GATE</span>
@@ -803,7 +803,7 @@ export function ArchitectureExplorer({
         </div>
       </div>
 
-      <div className="hairline-x mt-12 h-px w-full" />
+      <div className="hairline-x mt-8 h-px w-full" />
     </section>
   );
 }

@@ -75,9 +75,9 @@ export function ContactSection({ onOpenResume }: ContactSectionProps) {
   };
 
   return (
-    <section id="contact" className="scroll-mt-16 pb-14 pt-6 sm:pb-16">
+    <section id="contact" className="scroll-mt-16 pb-10 pt-5 sm:pb-12">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="rounded-2xl border border-zinc-200/80 bg-white/70 p-6 sm:p-8 dark:border-white/[0.08] dark:bg-[#0B0D12]/90">
+        <div className="rounded-2xl border border-zinc-200/80 bg-white/70 p-5 sm:p-6 dark:border-white/[0.08] dark:bg-[#0B0D12]/90">
           <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
             <div className="max-w-xl">
               <div className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-emerald-600 dark:text-emerald-400">
